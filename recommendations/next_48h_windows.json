@@ -1,23 +1,23 @@
 {
-  "origin": "2026-12-09 15:00:00+00:00",
+  "origin": "2026-12-10 19:00:00+00:00",
   "alpha": 0.5,
-  "recommendation": "Wait ~30h \u2014 best window starts Thu 21:00, runs 10h, avg 206 EUR/MWh, 71% renewable.",
+  "recommendation": "Wait ~33h \u2014 best window starts Sat 04:00, runs 11h, avg 168 EUR/MWh, 79% renewable.",
   "windows": [
     {
-      "start": "2026-12-10 21:00:00+00:00",
-      "end": "2026-12-11 07:00:00+00:00",
-      "duration_h": 10,
-      "avg_price": 206.48892796325686,
-      "avg_renewable_share": 0.707431435585022,
-      "avg_score": 0.8070344688967926
+      "start": "2026-12-12 04:00:00+00:00",
+      "end": "2026-12-12 15:00:00+00:00",
+      "duration_h": 11,
+      "avg_price": 167.60120580499824,
+      "avg_renewable_share": 0.7928676605224609,
+      "avg_score": 0.8777660588449412
     },
     {
-      "start": "2026-12-11 10:00:00+00:00",
-      "end": "2026-12-11 12:00:00+00:00",
-      "duration_h": 2,
-      "avg_price": 333.92333251953124,
-      "avg_renewable_share": 0.741256594657898,
-      "avg_score": 0.7278397624340367
+      "start": "2026-12-12 00:00:00+00:00",
+      "end": "2026-12-12 01:00:00+00:00",
+      "duration_h": 1,
+      "avg_price": 157.2239990234375,
+      "avg_renewable_share": 0.7620453834533691,
+      "avg_score": 0.7818527129663023
     }
   ]
 }
